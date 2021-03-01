@@ -47,8 +47,11 @@ stage('Delivery') {
                         }
 ```
 
-### Passo 5 - Deploymeny
-
+### Passo 5 - Deployment
+Na pasta raiz do projeto existem dois arquivos responsaveis por esse deploy, são eles:
+[application_deployment.tf](https://github.com/isaiasrider/devops_project/blob/master/application_deployment.tf)
+[deployment_variables.tf](https://github.com/isaiasrider/devops_project/blob/master/deployment_variables.tf)
+```
 stage('Deployment') {
              steps {
               sh "terraform init && terraform get"
@@ -56,6 +59,4 @@ stage('Deployment') {
 
                              }
                         }
-
-
-    }
+```
