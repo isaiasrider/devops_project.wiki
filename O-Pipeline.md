@@ -50,7 +50,8 @@ stage('Delivery') {
 ### Passo 5 - Deployment
 Na pasta raiz do projeto existem dois arquivos responsaveis por esse deploy, são eles:
 [application_deployment.tf](https://github.com/isaiasrider/devops_project/blob/master/application_deployment.tf)
-[deployment_variables.tf](https://github.com/isaiasrider/devops_project/blob/master/deployment_variables.tf)
+[deployment_variables.tf](https://github.com/isaiasrider/devops_project/blob/master/deployment_variables.tf). 
+
 ```
 stage('Deployment') {
              steps {
@@ -60,3 +61,7 @@ stage('Deployment') {
                              }
                         }
 ```
+O deploy foi feito utilizando um módulo bem flexível que eu escrevi á alguns dias atrás. <br>
+[module](https://github.com/isaiasrider/terraform-modules/tree/devops_project/modules/services/webserver_cluster) <br>
+
+Diante a essas informações preencha o arquivo **application_deployment.tf** de acordo com suas informações de deployment(ex: tamanho o asg, instance_profile, user_data script e etc).
